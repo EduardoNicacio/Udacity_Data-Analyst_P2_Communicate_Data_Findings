@@ -1,5 +1,10 @@
 # Project: Communicate Data Findings
 
+```md
+# Author: Eduardo Nicacio
+# Date: Dec. 10th, 2026
+```
+
 ## Check Before Submission
 
 Use the classroom instructions to complete the project. Once you're done, refer to the [Project Rubric](https://review.udacity.com/#!/rubrics/3592/view) to check if your project meets **all** specifications.
